@@ -1,5 +1,5 @@
 
-Acronyms and/or Abbreviations
+**Acronyms and/or Abbreviations**
 
 ![](https://user-images.githubusercontent.com/73950780/119573179-3243d000-bdb4-11eb-9e8b-6b4d027752a6.JPG)
 
