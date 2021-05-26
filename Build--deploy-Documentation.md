@@ -17,79 +17,75 @@ The purpose of this Software was to create an easy, user-friendly 3D Panorama vi
 ## Project Repository
 
 
-### GitHub organization structure
 
-1. > base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
+## Github organisation structure
 
-*  > /deliverables
+### base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
+
+-   **/deliverables**:
      textual deliverables, i.e. documents (pdf, doc, etc.), or software deliverables
 
 
-* > /assets
+-   **/assets**:
     manages URL generation and versioning of web assets such as CSS stylesheets, JavaScript files, and image files
 
-* > /src
+-   **/src**:
     stands for source, and is the raw code before minification or concatenation or some other compilation - used to read/edit the code
 
 
-* > /gitignore
+-   **/gitignore**:
    is a text file that tells Git which files or folders to ignore in a project
    
    
-* > /license
+-   **/license**:
     MIT License
     A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
     
 
-## Folder Structure
-2. > base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src): Front-end
+##  Folder Structure
+### base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src): Frontend
 
-It includes css(inside PanoViewer div),js, libs and index.html
+It includes css(inside PanoViewer div),js,libs and index.html
 
-* > /src/js/viewer
+*  **/src/js/viewer**:
   includes the general viewer files
   
-* > /src/libs
+*  **/src/libs**:
   includes jQuery and Three.js Library files
 
 
-**Folder Structure**
+## Folder Structure
 
-3. > base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js): Back-end
+### base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js): Backend
 
 Includes the js files and main.js
 
 
-** Bill of Material**
 
-*  [Node.js](https://nodejs.org/en/): JavaScript runtime environment Backend
+# Bill of Material
 
-*  [the three.js NPM package](https://www.npmjs.com/package/three): JavaScript library and API for animated 3D graphics
+- [Node.js](https://nodejs.org/en/): JavaScript runtime environment Backend
 
-*  [WebGL Overview - The Khronos Group Inc](https://www.khronos.org/webgl/): JavaScript API for rendering interactive 2D and 3D graphics
+- [the three.js NPM package](https://www.npmjs.com/package/three): JavaScript library and API for animated 3D graphics
 
-*  [License | jQuery Foundation](https://jquery.org/license/): JavaScript library for simple HTML DOM manipulation
+- [WebGL Overview - The Khronos Group Inc](https://www.khronos.org/webgl/): JavaScript API for rendering interactive 2D and 3D graphics
 
-*  [org.w3c.dom (Java Platform SE 8 ](https://docs.oracle.com/javase/8/docs/api/org/w3c/dom/package-summary.html): Web APIs frontend for display Visualizations basics
+- [License | jQuery Foundation](https://jquery.org/license/): JavaScript library for simple HTML DOM manipulation
+
+- [org.w3c.dom (Java Platform SE 8 ](https://docs.oracle.com/javase/8/docs/api/org/w3c/dom/package-summary.html): Web APIs frontend for display Visualizations basics
 
 
-## Build Process
-   Setup and start the Frontend
-
+# Build Process
+## Setup and start the Frontend
   * As the software is written in web technologies (html, css and mostly javascript), the files will be delivered to the client end of users. 
   * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the users monitor.
-
   
-## Deployment
-* The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. 
-* Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. 
-* The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
+# Deployment
+The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
 
+# Launching
+ - It is recommended to launch the backend in Visual Studio via Live Server. The launch settings can be found in the index.html file in the (/https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+- The launch can be done using any common Web browser.
 
-## Launching
- *  It is recommended to launch the backend in Visual Studio via Live Server. The launch settings can be found in the index.html file in the (/https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
-*  The launch can be done using any common Web browser.
-
-
-## Testing
-*  Once the Solution is running in the Browser you can test all the functions. 
+# Testing
+- Once the Solution is running in the Browser you can test all the functions.  
