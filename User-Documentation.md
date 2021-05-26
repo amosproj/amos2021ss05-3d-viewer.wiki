@@ -17,14 +17,10 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 
 The following figures shows how the functionalities mentioned above are seen by any user.
 
-
-**Figure 1.** Shows how the data object (images) are seen on the Studio Code. It includes the various functions created which is the Back-end development for the 3D viewer.  
-![](https://user-images.githubusercontent.com/73950780/119566353-56e77a00-bdab-11eb-9c39-d771e44b59c1.JPG)
-
-**Figure 2.** Shows how the Software goes LIVE and the steps needed in enabling. This can be seen on any common Web browser.
+**Figure 1.** Shows how the Software goes LIVE and the steps needed in enabling. This can be seen on any common Web browser.
 ![](https://user-images.githubusercontent.com/73950780/119566690-b5acf380-bdab-11eb-8fc9-5aa39b30bc37.JPG)
 
-**Figure 3.** Shows how the various functions mentioned can be viewed after it has been created in the code editor.
+**Figure 2.** Shows how the various functions mentioned can be viewed after it has been created in the code editor.
 ![](https://user-images.githubusercontent.com/73950780/119566656-acbc2200-bdab-11eb-9e7c-7ddbe82d9e73.JPG)
 
 Updates of the other functions will be added soon.
