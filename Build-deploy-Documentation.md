@@ -80,11 +80,13 @@ Includes the js files and main.js
   * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the users monitor.
   
 **Deployment**
-The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
+* The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. 
+* Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. 
+* The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
 
 **Launching**
- - It is recommended to launch the backend in Visual Studio via Live Server. The launch settings can be found in the index.html file in the (/https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
-- The launch can be done using any common Web browser.
+ *  It is recommended to launch the backend in Visual Studio via Live Server. The launch settings can be found in the index.html file in the (/https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+*  The launch can be done using any common Web browser.
 
 **Testing**
 *  Once the Solution is running in the Browser you can test all the functions. 
