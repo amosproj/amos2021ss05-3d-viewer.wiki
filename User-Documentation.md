@@ -1,6 +1,6 @@
 **USER DOCUMENTATION**
 
-This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other.With the help of this document, users will be able to understand the software front-end and back-end interfaces and use them in other projects.
+This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users will be able to understand the software front-end and back-end interfaces and use them in other projects.
 
 The project includes:
 
@@ -18,7 +18,7 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 The following figures shows how the functionalities mentioned above are seen by any user.
 
 
-**Figure 1.** Shows how the data object (images)are seen on the Studio Code.It includes the various functions created which is the Back-end development for the 3D viewer.  
+**Figure 1.** Shows how the data object (images) are seen on the Studio Code. It includes the various functions created which is the Back-end development for the 3D viewer.  
 ![](https://user-images.githubusercontent.com/73950780/119566353-56e77a00-bdab-11eb-9c39-d771e44b59c1.JPG)
 
 **Figure 2**. Shows how the Software goes LIVE and the steps needed in enabling.This can be seen on any common Web browser.
