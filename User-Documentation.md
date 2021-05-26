@@ -8,7 +8,7 @@ The project includes:
 * A simplified and easy to use functions
 * Possibility to be integrated into different Web applications
 
-The 3D Panorama Viewer Software requires a technology-based solution with primary functions,that will enable:
+The 3D Panorama Viewer Software requires a technology-based solution with primary functions, that will enable:
 
 * The 3D Panorama viewer to be Scalable(within a window)
 * The panorama can be rotated
