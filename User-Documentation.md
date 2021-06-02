@@ -14,7 +14,7 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 **USER EXPERIENCE**
 
 
-The data(model) to be displayed by the Panorama viewer is contained in a folder and its sub-folders.It is then transmitted by a web server to the web browser.Any common Web Browser(example Firefox) can be used .**Fig 1** Shows an example of how 3D images are viewed in the Browser.
+The data(model) to be displayed by the Panorama viewer is contained in a folder and its sub-folders. It is then transmitted by a web server to the web browser. Any common Web Browser(example Firefox) can be used .**Fig 1** Shows an example of how 3D images are viewed in the Browser.
 
 
 
@@ -52,7 +52,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 
 
 
-Finally with the help of the mouse when you double click you are able to change rooms or switch floors.This will be shown soon.
+Finally with the help of the mouse when you double click you are able to change rooms or switch floors. This will be shown soon.
 
 
 
