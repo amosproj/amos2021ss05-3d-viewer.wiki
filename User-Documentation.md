@@ -1,6 +1,6 @@
 **USER DOCUMENTATION**
 
-This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users will be able to understand the software front-end and back-end interfaces and use them in other projects.
+This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users will be able to understand the software's front-end and back-end interfaces and use them in other projects.
 
 
 The 3D Panorama Viewer Software requires a technology-based solution with primary functions, that will enable:
@@ -25,7 +25,7 @@ The data(model) to be displayed by the Panorama viewer is contained in a folder 
 
 
 
-With the mouse or touch-pad one can move in any direction in the panorama at a normal speed  and view the room. You just hold the mouse and move at any direction you want. You are also able  to determine your location on the map, so that you don’t get lost.
+With the mouse or touch-pad, one can move in any direction in the panorama at a normal speed and view the room. You just hold the mouse and move in any direction you want. You are also able to determine your location on the map so that you don’t get lost.
 
 ![](https://user-images.githubusercontent.com/73950780/120028728-5b06d800-bff5-11eb-8e33-02ce32fb7781.JPG)
 
@@ -43,7 +43,7 @@ Not only are you able to move within the Panorama but with the help of the mouse
 
 
 
-The function of zooming and viewing an image from a distance is also present. You are able to zoom the image whiles the person is static. You just have to scroll while using the mouse. The good part is that ,the zooming goes to the direction you want, meaning you have control of the area you want to zoom without the camera changing its view.
+The function of zooming and viewing an image from a distance is also present. You can zoom the image whiles the person is static. You just have to scroll while using the mouse. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view.
 
 ![](https://user-images.githubusercontent.com/73950780/120028890-9ef9dd00-bff5-11eb-95ef-3b1ea339eb3a.JPG)
 
