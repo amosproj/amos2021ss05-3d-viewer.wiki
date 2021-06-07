@@ -79,6 +79,9 @@ Includes the js files and main.js
 ## Setup and start the Frontend
   * As the software is written in web technologies (html, css and mostly javascript), the files will be delivered to the client end of users. 
   * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the users monitor.
+
+> A new Panorama viewer model can also be set up as follows:
+* [New 3D Panorama viewer model](https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation)
   
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
