@@ -49,8 +49,7 @@ Changing the floor is achieved by two HTML buttons and a dropdown menu in the fr
 Moving between panoramas is achieved by the onDoubleClick and viewerAPI.move functions. The information for the current panorama is updated.
 
 
-
-**Setting up a 3D Panorama Viewer Model**
+****[Setting up a New 3D Panorama Viewer Model](https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation)****
 
 The 3D viewer is for panoramic images and interactive virtual view. This Panorama Viewer is based upon HTML, Live Server, CSS, and WebGL technology. You can open any image, file to view from your computer or your Google Drive.
 The data ("model") to be displayed by a pano-based 3D-Viewer is contained in a folder and its subfolders and transmitted by a web server to the web browser.
