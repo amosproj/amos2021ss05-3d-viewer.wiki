@@ -7,8 +7,10 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 
 * The 3D Panorama viewer to be Scalable(within a window)
 * The panorama can be rotated
-* Moving through and switching between rooms/floors 
 * User location layout
+* Buttons for selecting or switching between floors
+* Interactive small plane figure, switch to any panoramas on the floor
+* Closeby panoramas show up with an X to move through rooms
 
 
 **USER EXPERIENCE**
