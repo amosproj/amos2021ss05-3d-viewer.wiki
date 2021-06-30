@@ -18,7 +18,7 @@ The data(model) to be displayed by the Panorama viewer is contained in a folder 
 
 
 
-![](https://user-images.githubusercontent.com/73950780/119883511-eb7ae500-bf2f-11eb-9ab1-9a8f385004b5.png)
+![image](https://user-images.githubusercontent.com/34005236/124004889-bfdc9600-d9d8-11eb-8e3e-31561559618e.png)
 ****
 **_Fig 1_**
 
@@ -52,7 +52,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 
 
 
-Finally with the help of the mouse when you double click you are able to change rooms or switch floors. This will be shown soon.
+When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever there's an X shows up to move to your desired place. Be careful that the closer your mouse is to the floor, the easier to get more nearby panoromas show up. Also, the panoramas behind the walls won't show up, so you should always walk through normal passage.
 
 
 
