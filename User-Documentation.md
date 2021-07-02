@@ -7,6 +7,7 @@ This document provides supporting information for users on how to use the 3D Pan
 
 The 3D Panorama Viewer Web Application applies technology-based solution with primary functions that enables:
 
+<a href="## FloorMap">点击跳转</a>
 * Access 3D Viewer directly through browser
 * Rotation of the Panorama
 * Zoom-in / out of the Panorama
@@ -19,7 +20,7 @@ The 3D Panorama Viewer Web Application applies technology-based solution with pr
 
 ## Access 3D Viewer
 
-This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de. 
+This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de.   
 Chrome and Microsoft Edge are recommended for accessing this web application. The data(model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser. **_Fig 1._** shows the start page of the 3D Viewer.
 
 
@@ -68,18 +69,21 @@ Now, the button control part. As you can see, there's three button about the sma
 
 ## Floor Map
 
+### Basic control
 Under the button control, you can see a small map or you can call small window, which contains the plane figure of the current floor. At the left top side, you can use the _+_ and _-_ button to zoom in and out to get to know better the floor sturcture, of course, using your mousewheel to zoom is also possible. **Fig 6.** shows when you zoom in the small map.
 
 ![image](https://user-images.githubusercontent.com/34005236/124008978-557a2480-d9dd-11eb-90f6-2edc6951afe9.png)  
 **_Fig 6. Floor Map._**
 ****
 
+### Full Screen Mode
 Next is the _Full Screen_ button in the small map, which you can view the map in the full screen mode, and close the full screen mode by the _Close Full Screen_ button or the esc button on your keyboard. In addition, when you hold your mouse and move on the small map, you will see different part of the plane figure. **Fig 7** shows when you use full screen mode.
 
 ![image](https://user-images.githubusercontent.com/34005236/124009810-5495c280-d9de-11eb-9ffc-561102c713e0.png)
 **_Fig 7. Full Screen Mode of the Map._**
 ****
 
+### Viewing Direction, Standing Location and Fast Movement
 The last part of the small map is the red triangle and the dots. The red triangle shows which direction you are looking at. You can experience more precise direction in the floor when viewing the panorama. See **Fig 8** 
 For the dots, the red dot is the panorama that you are current at, while the black dots are the other panoramas on this floor. You could jump to any place you want on the floor immediately by double clicking the closest black dot. See **Fig 9.** 
 
