@@ -96,16 +96,25 @@ For the dots, the red dot is the panorama that you are current at, while the bla
 
 ## ivPointsLayer™
 
-ivPointsLayer™ is a plugin for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/. Different functions are available to the user by controlling the menu located on the top of the Panorama.
+### Overview
+ivPointsLayer™ is a plugin for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
+Different functions are available to the user by controlling the menu located on the top of the Panorama. See **Fig 10.** 
 
-![image](https://user-images.githubusercontent.com/51960333/124298882-14a91980-db5d-11eb-8836-3c0e66e7d621.png)
+![image](https://user-images.githubusercontent.com/51960333/124298882-14a91980-db5d-11eb-8836-3c0e66e7d621.png)  
+**_Fig 10. ivPointsLayer™ Overview._** 
 
-At the top left of Panorama there is a control menu. Click on the first button to call out the settings menu. Click on the second button to toggle full screen. Click on the third button to show or hide the additional information. click on the fourth button to show or hide the operating instructions. the fifth and sixth buttons are used to import or export json data. The seventh button is used to hide the menu.
+### Control Menu
+At the top left of Panorama there is a control menu. Click on the first button to call out the settings menu. Click on the second button to toggle full screen. Click on the third button to show or hide the additional information. click on the fourth button to show or hide the operating instructions. the fifth and sixth buttons are used to import or export json data. The seventh button is used to hide the menu. See **Fig 11.** 
 
 ![image](https://user-images.githubusercontent.com/51960333/124298899-18d53700-db5d-11eb-811f-41f1aed15f7f.png)  
+**_Fig 11. Control Menu._** 
 
-At the top right of the panorama there is a "liste" button. By clicking on this button a number of pre-defined viewing points will be displayed and by clicking on them the user will be taken to different locations in the room. A description of the items placed in these locations is shown in the menu in the bottom left hand corner of the panorama. From this menu the user can change the status of the item, which includes: "In operation", "Malfunction" and "Under repair".
+### List Menu
+At the top right of the panorama there is a "liste" button. By clicking on this button a number of pre-defined viewing points will be displayed and by clicking on them the user will be taken to different locations in the room. A description of the items placed in these locations is shown in the menu in the bottom left hand corner of the panorama. From this menu the user can change the status of the item, which includes: "In operation", "Malfunction" and "Under repair". See **Fig 12.** 
 
 ![image](https://user-images.githubusercontent.com/51960333/124298924-1f63ae80-db5d-11eb-9c82-ed03b5e109d9.png)
+**_Fig 12. List Menu._**
+****
+
 
 Welcome to the amos-ss2021-3d-viewer wiki!
