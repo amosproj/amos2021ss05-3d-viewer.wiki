@@ -5,8 +5,8 @@ This document provides supporting information for users on how to use the 3D Pan
 The 3D Panorama Viewer Software requires a technology-based solution with primary functions, that will enable:
 
 * Access 3D Viewer directly through browser
+* Rotation of the Panorama
 * The 3D Panorama viewer to be Scalable(within a window)
-* The panorama can be rotated
 * User location layout
 * Buttons for selecting or switching between floors
 * Interactive small plane figure, switch to any panoramas on the floor
@@ -15,17 +15,19 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 
 # User Guide
 
-This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de. Chrome and Microsoft Edge are recommended for accessing this web application.
-The data(model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser.
+## Access 3D Viewer
+This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de. 
+Chrome and Microsoft Edge are recommended for accessing this web application. The data(model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser. Fig 1 shows the start page of the 3D Viewer.
 
 
 
 ![image](https://user-images.githubusercontent.com/34005236/124004889-bfdc9600-d9d8-11eb-8e3e-31561559618e.png)
-**_Fig 1_**
+**_Fig 1. Start Page of the 3D Viewer_**
 ****
 
 
 
+## Rotation of the panorama
 With the mouse or touch-pad, one can move in any direction in the panorama at a normal speed and view the room. You just hold the mouse and move in any direction you want. You are also able to determine your location on the map so that you don’t get lost. See **Fig 2**
 
 ![image](https://user-images.githubusercontent.com/34005236/124006547-b3593d00-d9da-11eb-948d-2431aef92b2c.png)
@@ -34,6 +36,7 @@ With the mouse or touch-pad, one can move in any direction in the panorama at a 
 
 
 
+## Zoom-in / out of the Panorama
 The function of zooming and viewing an image from a distance is also present. You can zoom the image whiles the person is static. You just have to scroll while using the mousewheel. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view. See **Fig 4**
 
 ![image](https://user-images.githubusercontent.com/34005236/124006773-f1566100-d9da-11eb-9a38-563fda834483.png)
