@@ -7,14 +7,13 @@ This document provides supporting information for users on how to use the 3D Pan
 
 The 3D Panorama Viewer Web Application applies technology-based solution with primary functions that enables:
 
-<a href="## FloorMap">点击跳转</a>
-* Access 3D Viewer directly through browser
-* Rotation of the Panorama
-* Zoom-in / out of the Panorama
-* Nearest Location of Panorama / Movement between Panorama
-* Change of floor
-* Floor Map
-* ivPointsLayer™
+- [Access 3D Viewer directly through browser](#access-3d-viewer)   
+- [Rotation of the Panorama](#rotation-of-the-panorama)  
+- [Zoom-in / out of the Panorama](#zoom-in-and-out-of-the-panorama)  
+- [Nearest Location of Panorama / Movement between Panorama](#nearest-location-of-panorama-and-movement-between-panorama)
+- [Change of floor](#change-of-floor)
+- [Floor Map](#floor-map)
+- [ivPointsLayer™](#ivpointslayer)
 
 
 
@@ -41,7 +40,7 @@ With the mouse or touch-pad, one can move in any direction in the panorama at a 
 
 
 
-## Zoom-in / out of the Panorama
+## Zoom-in and out of the Panorama
 
 The function of zooming and viewing an image from a distance is also present. You can zoom the image whiles the person is static. You just have to scroll while using the mousewheel. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view. See **Fig 3.**
 
@@ -50,7 +49,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 ****
 
 
-## Nearest Location of Panorama / Movement between Panorama
+## Nearest Location of Panorama and Movement between Panorama
 
 When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever there's an X shows up to move to your desired place. Be careful that the closer your mouse is to the floor, the easier to get more nearby panoromas show up. In addition, the panoramas behind the walls won't show up, so you should always walk through normal passage. See **Fig 4.**
 
@@ -98,7 +97,7 @@ For the dots, the red dot is the panorama that you are current at, while the bla
 
 <add raycaster>
 
-## ivPointsLayer™
+## ivPointsLayer
 
 ### Overview
 ivPointsLayer™ is a plugin for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
