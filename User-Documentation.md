@@ -94,7 +94,7 @@ For the dots, the red dot is the panorama that you are current at, while the bla
 
 <add raycaster>
 
-##ivPointsLayer™
+## ivPointsLayer™
 
 ivPointsLayer™ is a plugin for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/. Different functions are available to the user by controlling the menu located on the top of the Panorama.
 
