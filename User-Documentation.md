@@ -1,4 +1,4 @@
-**#Introduction#**
+#Introduction#
 
 This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users will be able to understand the software's front-end and back-end interfaces and use them in other projects.
 
@@ -13,7 +13,7 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 * Closeby panoramas show up with an X to move through rooms
 
 
-**#User Guide#**
+#User Guide#
 
 
 The data(model) to be displayed by the Panorama viewer is contained in a folder and its sub-folders. It is then transmitted by a web server to the web browser. Any common Web Browser(example Firefox) can be used .**Fig 1** Shows an example of how 3D images are viewed in the Browser.
