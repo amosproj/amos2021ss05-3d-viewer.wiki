@@ -9,8 +9,8 @@ The 3D Panorama Viewer Web Application applies technology-based solution with pr
 
 - [Access 3D Viewer directly through browser](#access-3d-viewer)   
 - [Rotation of the Panorama](#rotation-of-the-panorama)  
-- [Zoom-in / out of the Panorama](#zoom-in-and-out-of-the-panorama)  
-- [Nearest Location of Panorama / Movement between Panorama](#nearest-location-of-panorama-and-movement-between-panorama)
+- [Zoom-in / out of the Panorama](#zoom-in--out-of-the-panorama)  
+- [Nearest Location of Panorama / Movement between Panorama](#nearest-location-of-panorama--movement-between-panorama)
 - [Change of floor](#change-of-floor)
 - [Floor Map](#floor-map)
 - [ivPointsLayer™](#ivpointslayer)
@@ -49,7 +49,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 ****
 
 
-## Nearest Location of Panorama and Movement between Panorama
+## Nearest Location of Panorama / Movement between Panorama
 
 When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever there's an X shows up to move to your desired place. Be careful that the closer your mouse is to the floor, the easier to get more nearby panoromas show up. In addition, the panoramas behind the walls won't show up, so you should always walk through normal passage. See **Fig 4.**
 
