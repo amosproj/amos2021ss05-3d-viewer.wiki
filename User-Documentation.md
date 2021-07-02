@@ -22,7 +22,7 @@ Chrome and Microsoft Edge are recommended for accessing this web application. Th
 
 
 ![image](https://user-images.githubusercontent.com/34005236/124004889-bfdc9600-d9d8-11eb-8e3e-31561559618e.png)
-<center>**_Fig 1. Start Page of the 3D Viewer_**</center>
+<center>Fig 1. Start Page of the 3D Viewer</center>
 ****
 
 
