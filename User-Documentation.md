@@ -40,7 +40,7 @@ With the mouse or touch-pad, one can move in any direction in the panorama at a 
 
 
 
-## Zoom-in and out of the Panorama
+## Zoom-in / out of the Panorama
 
 The function of zooming and viewing an image from a distance is also present. You can zoom the image whiles the person is static. You just have to scroll while using the mousewheel. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view. See **Fig 3.**
 
