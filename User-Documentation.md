@@ -105,12 +105,14 @@ Different functions are available to the user by controlling the menu located on
 
 ![image](https://user-images.githubusercontent.com/51960333/124298882-14a91980-db5d-11eb-8836-3c0e66e7d621.png)  
 **_Fig 10. ivPointsLayer™ Overview._** 
+****  
 
 ### Control Menu
 At the top left of Panorama there is a control menu. Click on the first button to call out the settings menu. Click on the second button to toggle full screen. Click on the third button to show or hide the additional information. click on the fourth button to show or hide the operating instructions. the fifth and sixth buttons are used to import or export json data. The seventh button is used to hide the menu. See **Fig 11.** 
 
 ![image](https://user-images.githubusercontent.com/51960333/124298899-18d53700-db5d-11eb-811f-41f1aed15f7f.png)  
 **_Fig 11. Control Menu._** 
+****  
 
 ### List Menu
 At the top right of the panorama there is a "liste" button. By clicking on this button a number of pre-defined viewing points will be displayed and by clicking on them the user will be taken to different locations in the room. A description of the items placed in these locations is shown in the menu in the bottom left hand corner of the panorama. From this menu the user can change the status of the item, which includes: "In operation", "Malfunction" and "Under repair". See **Fig 12.** 
