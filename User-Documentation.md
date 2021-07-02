@@ -117,7 +117,4 @@ At the top right of the panorama there is a "liste" button. By clicking on this 
 
 ![image](https://user-images.githubusercontent.com/51960333/124298924-1f63ae80-db5d-11eb-9c82-ed03b5e109d9.png)
 **_Fig 12. List Menu._**
-****
-
-
-Welcome to the amos-ss2021-3d-viewer wiki!
+****  
