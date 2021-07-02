@@ -4,6 +4,7 @@ This document provides supporting information for users on how to use the 3D Pan
 
 The 3D Panorama Viewer Software requires a technology-based solution with primary functions, that will enable:
 
+* Access 3D Viewer directly through browser
 * The 3D Panorama viewer to be Scalable(within a window)
 * The panorama can be rotated
 * User location layout
@@ -14,8 +15,8 @@ The 3D Panorama Viewer Software requires a technology-based solution with primar
 
 # User Guide
 
-
-The data(model) to be displayed by the Panorama viewer is contained in a folder and its sub-folders. It is then transmitted by a web server to the web browser. Any common Web Browser(example Firefox) can be used .**Fig 1** Shows an example of how 3D images are viewed in the Browser.
+This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de. Chrome and Microsoft Edge are recommended for accessing this web application.
+The data(model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser.
 
 
 
