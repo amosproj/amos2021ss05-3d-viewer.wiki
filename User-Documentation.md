@@ -47,7 +47,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever there's an X shows up to move to your desired place. Be careful that the closer your mouse is to the floor, the easier to get more nearby panoromas show up. In addition, the panoramas behind the walls won't show up, so you should always walk through normal passage. See **Fig 4.**
 
 ![image](https://user-images.githubusercontent.com/34005236/124006998-337fa280-d9db-11eb-9273-d7fd58c0e78e.png)
-**_Fig 4. Showing the location of the nearest Panorama_**
+**_Fig 4. Nearest Location of Panorama / Movement between Panorama_**
 ****
 
 ## Change of Floor
