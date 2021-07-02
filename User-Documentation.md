@@ -1,10 +1,10 @@
 # Introduction
 
-This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users will be able to understand how to start and use this web application.
+This document provides supporting information for users on how to use the 3D Panorama viewer. It illustrates the various components and their relationships with each other. With the help of this document, users are able to understand how to access and apply this web application.
 
 
 # User Guide
-The 3D Panorama Viewer Software requires a technology-based solution with primary functions, that will enable:
+The 3D Panorama Viewer Web Application applies technology-based solution with primary functions that enables:
 
 * Access 3D Viewer directly through browser
 * Rotation of the Panorama
