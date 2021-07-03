@@ -1,5 +1,7 @@
 # 3D Panorama Viewer | AMOS Project 5
 
+![](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/Deliverables/2021-04-20-Final-Logo.png)
+
 * Introduction
 * Project repository
 * Bill of material
