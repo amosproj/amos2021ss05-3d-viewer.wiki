@@ -11,7 +11,9 @@
 
 ## Introduction
 
-The purpose of this Software is to create an easy, user-friendly 3D Panorama viewer which has different functions like zooming in, rotating, switching between panoramas and the use of a mouse or arrow keys to navigate through panoramas. A map is also included to enable the user to know their location whilst moving through the rooms/floors. This document provides information on how to build/deploy a 3D Panorama viewer.
+The purpose of this Software is to create an easy, user-friendly 3D Panorama viewer which has different functions like zooming in, rotating, switching between panoramas and the use of a mouse or arrow keys to navigate through panoramas. A map is also included to enable the user to know their location whilst moving through the rooms/floors. 
+
+This document provides information on how to build/deploy a 3D Panorama viewer.
 
 
 ## Project Repository
