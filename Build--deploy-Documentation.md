@@ -77,10 +77,10 @@ Includes the js files and main.js
 * [New 3D Panorama viewer model](https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation)
   
 # Deployment
-The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user. The base directory for a panorama image dataset has to be set in “Globals.js”(https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/js/viewer/Globals.js).
+The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply to copy it on a webserver and have it deliver the content via HTTP to the user.
 
 # Launching
- - It is recommended to launch the backend in Visual Studio via Live Server. The launch settings can be found in the index.html file in the (/https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+ - For this project [Visual Studio editor](https://code.visualstudio.com/) was used and a Live Server plug-in installed .This enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 - The launch can be done using any common Web browser.
 
 # Testing
