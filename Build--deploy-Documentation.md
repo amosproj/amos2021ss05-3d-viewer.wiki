@@ -20,34 +20,28 @@ This document provides information on how to build/deploy a 3D Panorama viewer.
 
 
 
-## Github organisation structure
+## GitHub organization structure
 
 ### base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
 
--   **/deliverables**:
-     textual deliverables, i.e. documents (pdf, doc, etc.), or software deliverables
+-   **/[deliverables](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/Deliverables)**:
+     textual deliverables, i.e. documents (PDF, doc, etc.), or software deliverables.
+    
+-   **/[src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src)**:
+    manages URL generation and versioning of web assets such as CSS, JavaScript files, and starter.html.
 
-
--   **/assets**:
-    manages URL generation and versioning of web assets such as CSS stylesheets, JavaScript files, and image files
-
--   **/src**:
-    stands for source, and is the raw code before minification or concatenation or some other compilation - used to read/edit the code
-
-
--   **/gitignore**:
+-   **/[gitignore](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/.gitignore)**:
    is a text file that tells Git which files or folders to ignore in a project
    
    
--   **/license**:
-    MIT License
-    A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+-   **/[license](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/LICENSE)**:
+    This Software is released under the [MIT License](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/LICENSE).A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
     
 
 ##  Folder Structure
 ### base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src): Frontend
 
-It includes css(inside PanoViewer div),js,libs and index.html
+It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/css)(inside PanoViewer div),JS,[libs](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/libs) and [starter.index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 
 *  **/src/js/viewer**:
   includes the general viewer files
