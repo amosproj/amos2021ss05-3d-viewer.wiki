@@ -32,27 +32,26 @@ This document provides information on how to build/deploy a 3D Panorama viewer.
 
 -   **/[gitignore](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/.gitignore)**:
    is a text file that tells Git which files or folders to ignore in a project
-   
-   
+    
 -   **/[license](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/LICENSE)**:
-    This Software is released under the [MIT License](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/LICENSE).A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+    this Software is released under the [MIT License](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/LICENSE).A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
     
 
 ##  Folder Structure
-### base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src): Frontend
+### Frontend : [viewer](https://github.com/amosproj/amos-ss2021-3d-viewer)
 
 It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/css)(inside PanoViewer div),JS,[libs](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/libs) and [starter.index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 
-*  **/src/js/viewer**:
+*  **/[src/js/viewer](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src)**:
   includes the general viewer files
   
-*  **/src/libs**:
+*  **/[src/libs](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/libs)**:
   includes jQuery and Three.js Library files
 
 
 ## Folder Structure
 
-### base folder: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js): Backend
+### Backend: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js)
 
 Includes the js files and main.js
 
