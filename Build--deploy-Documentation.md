@@ -19,9 +19,6 @@ This document provides information on how to build/deploy a 3D Panorama viewer.
 
 
 ## Project Repository
-
-
-
 ## GitHub organization structure
 
 ### base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
@@ -42,7 +39,7 @@ This document provides information on how to build/deploy a 3D Panorama viewer.
 ##  Folder Structure
 ### Frontend : [viewer](https://github.com/amosproj/amos-ss2021-3d-viewer)
 
-It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/css)(inside PanoViewer div),JS,[libs](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/libs) and [starter.index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/css)(inside PanoViewer div),[js](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js/viewer),[libs](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/libs) and [starter.index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 
 *  **/[src/js/viewer](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src)**:
   includes the general viewer files
@@ -56,7 +53,6 @@ It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/sr
 ### Backend: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js)
 
 Includes the js files and main.js
-
 
 
 # Bill of Material
