@@ -21,7 +21,7 @@ This document provides information on how to build/deploy a 3D Panorama viewer.
 ## Project Repository
 ## GitHub organization structure
 
-### base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
+### Base folder: [/main](https://github.com/amosproj/amos-ss2021-3d-viewer/find/main):
 
 -   **/[deliverables](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/Deliverables)**:
      textual deliverables, i.e. documents (PDF, doc, etc.), or software deliverables.
@@ -57,15 +57,15 @@ Includes the js files and main.js
 
 # Bill of Material
 
-- [Node.js](https://nodejs.org/en/): JavaScript runtime environment Backend
+- [Node.js](https://nodejs.org/en/): JavaScript runtime environment Backend.
 
-- [the three.js NPM package](https://www.npmjs.com/package/three): JavaScript library and API for animated 3D graphics
+- [The three.js NPM package](https://www.npmjs.com/package/three): JavaScript library and API for animated 3D graphics.
 
-- [WebGL Overview - The Khronos Group Inc](https://www.khronos.org/webgl/): JavaScript API for rendering interactive 2D and 3D graphics
+- [WebGL Overview - The Khronos Group Inc](https://www.khronos.org/webgl/): JavaScript API for rendering interactive 2D and 3D graphics.
 
-- [License | jQuery Foundation](https://jquery.org/license/): JavaScript library for simple HTML DOM manipulation
+- [License | jQuery Foundation](https://jquery.org/license/): JavaScript library for simple HTML DOM manipulation.
 
-- [org.w3c.dom (Java Platform SE 8 ](https://docs.oracle.com/javase/8/docs/api/org/w3c/dom/package-summary.html): Web APIs frontend for display Visualizations basics
+- [Org.w3c.dom (Java Platform SE 8 ](https://docs.oracle.com/javase/8/docs/api/org/w3c/dom/package-summary.html): Web APIs frontend for display Visualizations basics.
 
 
 # Build Process
@@ -73,7 +73,7 @@ Includes the js files and main.js
   * As the software is written in web technologies (html, css and mostly javascript), the files will be delivered to the client end of users. 
   * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the users monitor.
 
-> A new Panorama viewer model can also be set up as follows:
+> A new Panorama viewer model can be built by following the Software Architecture overview:
 * [New 3D Panorama viewer model](https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation)
   
 # Deployment
