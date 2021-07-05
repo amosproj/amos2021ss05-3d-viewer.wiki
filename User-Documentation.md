@@ -13,7 +13,7 @@ The 3D Panorama Viewer Web Application applies technology-based solution with pr
 - [Nearest Location of Panorama / Movement between Panorama](#nearest-location-of-panorama--movement-between-panorama)
 - [Change of floor](#change-of-floor)
 - [Floor Map](#floor-map)
-- [ivPointsLayer™](#ivpointslayer)
+- [A Plugin Example - ivPointsLayer™](#a-plugin-example---ivpointslayer)
 
 
 
@@ -97,26 +97,12 @@ The red dot is the panorama that you are currently at, while the black dots are 
 
 <add raycaster>
 
-## ivPointsLayer™
+## A Plugin Example - ivPointsLayer™
 
-### Overview
-ivPointsLayer™ is a plugin for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
-Different functions are available to the user by controlling the menu located on the top of the Panorama. See **Fig 10.** 
-
-![image](https://user-images.githubusercontent.com/51960333/124298882-14a91980-db5d-11eb-8836-3c0e66e7d621.png)  
-**_Fig 10. ivPointsLayer™ Overview._** 
-****  
-
-### Control Menu
-At the top left of Panorama there is a control menu. Click on the first button to call out the settings menu. Click on the second button to toggle full screen. Click on the third button to show or hide the additional information. Click on the fourth button to show or hide the operating instructions. The fifth and sixth buttons are used to import or export json data. The seventh button is used to hide the menu. See **Fig 11.** 
-
-![image](https://user-images.githubusercontent.com/51960333/124298899-18d53700-db5d-11eb-811f-41f1aed15f7f.png)  
-**_Fig 11. Control Menu._** 
-****  
-
-### List Menu
-At the top right of the panorama there is a "liste" button. By clicking on this button a number of predefined viewing points will be displayed and by clicking on them the user will be taken to different locations in the room. A description of the items placed in these locations is shown in the menu in the bottom left corner of the panorama. From this menu the user can change the items' status, which includes: "In operation", "Malfunction" and "Under repair". See **Fig 12.** 
+ivPointsLayer™ is a plugin, that is developed by [Büren & Partner Software-Design](http://www.bup-nbg.de/) for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
+Different functions are available to the user by controlling the menu located on the top of the Panorama. 
+By clicking on "liste" button on the top right corner, a number of predefined viewing points are showed, and corresponding panoramas with items will be displayed by clicking on them. A description of the items placed in these locations is shown in the menu in the bottom left corner of the panorama. From this menu the user can change the items' status, which includes: "In operation", "Malfunction" and "Under repair". See **Fig 10.** 
 
 ![image](https://user-images.githubusercontent.com/51960333/124298924-1f63ae80-db5d-11eb-9c82-ed03b5e109d9.png)
-**_Fig 12. List Menu._**
+**_Fig 10. ivPointsLayer™._**
 ****  
