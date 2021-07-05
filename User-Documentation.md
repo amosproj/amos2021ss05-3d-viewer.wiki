@@ -83,7 +83,7 @@ Next is the _Full Screen_ button in the small map, which allows the user to view
 ****
 
 ### Viewing Direction, Standing Location and Fast Movement
-The last part of the small map is the red triangle and the dots. The red triangle shows which direction you are looking. You can experience more precise direction on the floor when viewing the panorama. See **Fig 8** 
+The last part of the small map is the red triangle and the dots. The red triangle shows which direction you are looking. You can experience more precise direction on the floor when viewing the panorama.(See **Fig 8**) 
 The red dot is the panorama that you are currently at, while the black dots are the other panoramas on this floor. You could jump to any place you want on the floor by double clicking the closest black dot. See **Fig 9.** 
 
 ![image](https://user-images.githubusercontent.com/34005236/124010830-a2f79100-d9df-11eb-8d1f-9016d2e8ba74.png)
