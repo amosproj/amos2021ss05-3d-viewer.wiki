@@ -20,7 +20,7 @@ The 3D Panorama Viewer Web Application applies technology-based solution with pr
 ## Access 3D Viewer
 
 This 3D Viewer web application can be easily accessed via https://50-jahre-informatik.cs.fau.de.   
-Chrome and Microsoft Edge are recommended for accessing this web application. The data(model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser. **_Fig 1._** shows the start page of the 3D Viewer.
+Chrome and Microsoft Edge are recommended for accessing this web application. The data (model) to be displayed by the Panorama viewer is stored in the web server and transmitted to the web browser. **_Fig 1._** shows the start page of the 3D Viewer.
 
 
 
