@@ -80,7 +80,7 @@ Includes the js files and main.js
 The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
 # Launching
- - Any Code Editor can be used .For this project [Visual Studio Code editor](https://code.visualstudio.com/)was used and a Live Server plug-in installed .The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+ - Any Code Editor can be used .For this project [Visual Studio Code editor](https://code.visualstudio.com/) was used and a Live Server plug-in installed .The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 - The launch can be done using any common Web browser.
 
 # Testing
