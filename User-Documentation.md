@@ -95,7 +95,8 @@ The red dot is the panorama where users are currently at, while the black dots a
 
 ## A Plugin Example - ivPointsLayer™
 
-ivPointsLayer™ is a plugin, that is developed by [Büren & Partner Software-Design](http://www.bup-nbg.de/) for displaying and managing specific items in the room. The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
+ivPointsLayer™ is a plugin, that is developed by [Büren & Partner Software-Design](http://www.bup-nbg.de/) for displaying and managing specific items in the room.  
+The 3D Viewer with the plugin already installed can be accessed via https://50-jahre-informatik.cs.fau.de/FAU_POIs/.  
 Different functions are available to the user by controlling the menu located on the top of the Panorama. 
 By clicking on "liste" button on the top right corner, a number of predefined viewing points are showed, and corresponding panoramas with items will be displayed by clicking on them. A description of the items placed in these locations is shown in the menu in the bottom left corner of the panorama. From this menu the user can change the items' status, which includes: "In operation", "Malfunction" and "Under repair". See **Fig 10.** 
 
