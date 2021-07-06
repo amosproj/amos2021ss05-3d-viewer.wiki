@@ -168,6 +168,36 @@ The file data.json contains the metadata defining the panorama image locations.T
 
 The metadata is contained in the root object with the following names:
 
+<table>
+  <tr>
+  <td>"images"
+   <td>Array
+   </td>
+   <td>Images Array
+   </td>
+  </tr>
+  <tr>
+  <td>"lon0"
+   <td>Number
+   </td>
+   <td>Reference longitude of model (WGS 84)
+   </td>
+  </tr>
+  <tr>
+  <td>"lat0"
+   <td>Number
+   </td>
+   <td>Reference latitude of model (WGS 84)
+   </td>
+  </tr>
+  <tr>
+  <td>"floors"
+   <td>Object
+   </td>
+   <td>Floors Object
+   </td>
+  </tr>
+</table>
 
 
 
