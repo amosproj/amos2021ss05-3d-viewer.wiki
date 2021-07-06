@@ -34,7 +34,7 @@ Chrome and Microsoft Edge are recommended for accessing this web application. Th
 
 With the mouse or touch-pad, one can rotate in any direction in the panorama at a normal speed and view the room. You just hold down the left mouse button and move in any direction you want. You are also able to determine your location on the map so that you don’t get lost. See **Fig 2.**
 
-![image](https://user-images.githubusercontent.com/51960333/124611425-ba1c0000-de71-11eb-8943-6ba825f66e90.png)  
+![image](https://user-images.githubusercontent.com/51960333/124619635-19c9d980-de79-11eb-9285-8c75886ec0dc.png)  
 **_Fig 2. Rotation of the Panorama._**
 ****
 
@@ -61,7 +61,7 @@ When moving the mouse, the nearby panorama will show up on the floor with an X. 
 
 As you can see, there are three buttons above the small map. On the left, there's a dropdown list showing different floors. You can choose your desired floor and switch to it just by one click. On the right side, there are _floor_ _up_ and _floor_ _down_ buttons, you can choose to go up or down one floor. Remember, when you are on the highest floor, the _floor_ _up_ button will be disable, and when you are on the lowest floor, the _floor_ _down_ button will be disable! See **Fig 5.**
 
-![image](https://user-images.githubusercontent.com/51960333/124612995-14699080-de73-11eb-87e2-69106d789870.png)  
+![image](https://user-images.githubusercontent.com/51960333/124620173-880e9c00-de79-11eb-9122-676d34022b0d.png)   
 **_Fig 5. Change of Floor_**
 ****
 
