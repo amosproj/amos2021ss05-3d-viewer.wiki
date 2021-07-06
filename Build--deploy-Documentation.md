@@ -4,7 +4,6 @@
 
 * Introduction
 * Project repository
-* Bill of material
 * Build process
 * Deployment
 * Launching
@@ -53,20 +52,6 @@ It includes [CSS](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/sr
 ### Backend: [/src](https://github.com/amosproj/amos-ss2021-3d-viewer/tree/main/src/js)
 
 Includes the js files and main.js
-
-
-# Bill of Material
-
-- [Node.js](https://nodejs.org/en/): JavaScript runtime environment Backend.
-
-- [The three.js NPM package](https://www.npmjs.com/package/three): JavaScript library and API for animated 3D graphics.
-
-- [WebGL Overview - The Khronos Group Inc](https://www.khronos.org/webgl/): JavaScript API for rendering interactive 2D and 3D graphics.
-
-- [License | jQuery Foundation](https://jquery.org/license/): JavaScript library for simple HTML DOM manipulation.
-
-- [Org.w3c.dom (Java Platform SE 8 ](https://docs.oracle.com/javase/8/docs/api/org/w3c/dom/package-summary.html): Web APIs frontend for display Visualizations basics.
-
 
 # Build Process
 ## Setup and start the Frontend
