@@ -55,12 +55,122 @@ Includes the js files and main.js
 
 # Build Process
 ## Setup and start the Frontend
-  * As the software is written in web technologies (html, css and mostly javascript), the files will be delivered to the end user. 
-  * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the user's monitor.
+  * As the software is written in web technologies (html, CSS and mostly JavaScript), the files will be delivered to the end user. 
+  * There the browser will compile the JavaScript, link all the files together and render the final result in the browser window on the user's monitor.
 
-When building a new model for a pano-based-3D-viewer 
+A new model for a pano-based-3D-viewer can be built with the help of the metadata below.
 
-  
+****Folder Structure****
+
+The data ("model") to be displayed by a pano-based 3D-Viewer is contained in a folder and its sub folders and transmitted by a web server to the web browser.
+
+**Root Folder**
+
+The root folder of the model (accessible through the baseUrl) contains the following files and sub folders:
+
+
+
+<table>
+  <tr>
+   <td>data.json
+   </td>
+   <td>Metadata of the panorama image locations
+   </td>
+  </tr>
+  <tr>
+   <td>0
+   </td>
+   <td>Sub folder for first group of panorama images (0 ... 99)
+   </td>
+  </tr>
+  <tr>
+   <td>1
+   </td>
+   <td>Sub folder for second group of panorama images (100 ... 199)
+   </td>
+  </tr>
+  <tr>
+   <td>2
+   </td>
+   <td>Sub folder for second group of panorama images (200 ... 299)
+   </td>
+  </tr>
+  <tr>
+   <td>(n)
+   </td>
+   <td>Sub folder for last group of panorama images ((n) * 100 ...)
+   </td>
+  </tr>
+  <tr>
+   <td>map(i).png
+   </td>
+   <td>Floor map image
+   </td>
+  </tr>
+</table>
+
+
+
+**Image Group Folder**
+
+The necessary images to display panorama images for different locations were grouped indifferent folders to avoid oversized directories on the web server.The   necessary   images   for   a   panorama   image   location  (imageNum)  (as   defined   by data.json) are stored in a folder (groupName). The (groupName) is created as follows:The integer (imageNum) is divided by 100 and rounded down to the next integer less than or equal to the result of the division.The   image   group   folder   (e.g.  0)   contains   the   following   files   for   each   panorama   image location (imageNum):
+
+<table>
+  <tr>
+   <td>(imageNum)r3.jpg
+   </td>
+   <td>Panorama image in the highest resolution (HD; e.g. 8192×4096)
+   </td>
+  </tr>
+  <tr>
+   <td>(imageNum)r2.jpg
+   </td>
+   <td>Panorama image in half resolution (SD; e.g. 4096×2048)
+   </td>
+  </tr>
+  <tr>
+   <td>(imageNum)r1.jpg
+   </td>
+   <td>Panorama image in quarter resolution (e.g. 2048×1024)
+   </td>
+  </tr>
+  <tr>
+  <td>(imageNum)r0.jpg
+   </td>
+   <td>Panorama image "thumbnail" in lowest resolution (grayscale; e.g.1024×512)
+   </td>
+  </tr>
+  <tr>
+   <td>(imageNum)d.png
+   </td>
+   <td>24 bit depth map of panorama (RGB format: red channel contains the least significant bits, blue channel contains the most significant bits; e.g. 1024×512)
+   </td>
+  </tr>
+  <tr>
+   <td>(imageNum)d.webp
+   </td>
+   <td>24 bit depth map of panorama (WebP lossless format: red channel contains the least significant bits, blue channel contains the most significant bits; alpha channel is ignored; e.g. 1024×512)This alternative shall only be used if supported by the browser.
+   </td>
+  </tr>
+</table>
+ 
+
+ 
+The 24 bit depth maps have a millimeter resolution, i.e. the value 1 corresponds to a depth of 1 millimeter.
+
+
+****Metadata of Panorama Image Locations****
+
+The file data.json contains the metadata defining the panorama image locations.This file is in JSON format.
+
+
+**Root Object**
+
+The metadata is contained in the root object with the following names:
+
+
+
+
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
