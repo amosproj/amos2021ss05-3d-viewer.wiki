@@ -269,6 +269,7 @@ The images array contains one entry per panorama image. The first entry correspo
 The orientation of the panorama image relative to east is specified using a quaternion:
 
 
+![](https://i.postimg.cc/5tvztbpw/Capture0.jpg)
 
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the JavaScript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
