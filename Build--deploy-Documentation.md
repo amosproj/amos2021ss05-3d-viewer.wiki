@@ -199,10 +199,72 @@ The metadata is contained in the root object with the following names:
   </tr>
 </table>
 
+**Images Array**
 
+The images array contains one entry per panorama image. The first entry corresponds to(imageNum)0.Each entry is an array with the following entries:
+
+
+<table>
+  <tr>
+  <td>0
+   <td>Number
+   </td>
+   <td>Longitude of panorama (WGS 84)
+   </td>
+  </tr>
+  <tr>
+  <td>1
+   <td>Number
+   </td>
+   <td>Latitude of panorama (WGS 84)
+   </td>
+  </tr>
+  <tr>
+  <td>2
+   <td>Number
+   </td>
+   <td>Z coordinate of panorama (in meters; e.g. Height above ground level)
+   </td>
+  </tr>
+  <tr>
+  <td>3
+   <td>Number
+   </td>
+   <td>Real part of orientation quaternion;three.js"w coordinate"
+   </td>
+  </tr>
+  <tr>
+  <td>4
+   <td>Number
+   </td>
+   <td>1st imaginary part of orientation quaternion;three.js"x coordinate"
+   </td>
+  </tr>
+  <tr>
+  <td>5
+   <td>Number
+   </td>
+   <td>2nd imaginary part of orientation quaternion;three.js"y coordinate"
+ </td>
+  </tr>
+  <tr>
+  <td>6
+   <td>Number
+   </td>
+   <td>3rd imaginary part of orientation quaternion; three.js"z coordinate"
+ </td>
+  </tr>
+  <tr>
+  <td>7
+   <td>Number
+   </td>
+   <td>Floor coordinate of panorama (in meters; differing from the above mentioned Z coordinate)
+</td>
+  </tr>
+</table>
 
 # Deployment
-The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
+The codebase includes everything from the HTML index file to minified versions of the JavaScript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
 # Launching
  - Any Code Editor can be used .For this project [Visual Studio Code editor](https://code.visualstudio.com/) was used and a Live Server plug-in installed .The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
