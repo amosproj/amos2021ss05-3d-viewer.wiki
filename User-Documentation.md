@@ -32,7 +32,7 @@ Chrome and Microsoft Edge are recommended for accessing this web application. Th
 
 ## Rotation of the panorama
 
-With the mouse or touch-pad, one can rotate in any direction in the panorama at a normal speed and view the room. You just hold down the left mouse button and move in any direction you want. You are also able to determine your location on the map so that you don’t get lost. See **Fig 2.**
+With the mouse or touch-pad, users can rotate in any direction in the panorama at a normal speed and view the room. Users just hold down the left mouse button and move in any direction. Users are also able to view the location on the map in case they get lost. See **Fig 2.**
 
 ![image](https://user-images.githubusercontent.com/51960333/124619635-19c9d980-de79-11eb-9285-8c75886ec0dc.png)  
 **_Fig 2. Rotation of the Panorama._**
@@ -42,7 +42,7 @@ With the mouse or touch-pad, one can rotate in any direction in the panorama at 
 
 ## Zoom-in / out of the Panorama
 
-The function of zooming and viewing an image from a distance is also present. You can zoom in/out the image while the person is static. You just have to scroll the mouse wheel. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view. See **Fig 3.**
+The function of zooming and viewing an image from a distance is also present. Users can zoom in and out of the image from where they are standing, by scrolling the mouse wheel. The good part is that the zooming goes in the direction where users want, meaning users have control of the area they want to zoom, without the changing the view of camera. See **Fig 3.**
 
 ![image](https://user-images.githubusercontent.com/51960333/124611953-36aede80-de72-11eb-9e1c-3a75c3c5644a.png)  
 **_Fig 3. Zoom in / out of the Panorama._**
@@ -51,7 +51,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 
 ## Nearest Location of Panorama / Movement between Panorama
 
-When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever X shows up to move to your desired place. Be careful that if the cursor is too far from the ground to the ceiling, the mesh will disapper. In addition, the panoramas behind the walls won't show up, so you should always walk through normal passages. See **Fig 4.**
+When moving the mouse, the position of the panorama, which has the nearest distance to the mouse is marked with an X. Users can move to their desired loacation where the X shows up, by double clicking the mouse. Be careful that if the cursor is too far from the ground to the ceiling, the mesh will disapper. In addition, the panoramas behind the walls won't show up, so users should always walk through normal passages. See **Fig 4.**
 
 ![image](https://user-images.githubusercontent.com/51960333/124612483-a6bd6480-de72-11eb-83ac-19ad91f9142c.png)  
 **_Fig 4. Nearest Location of Panorama / Movement between Panorama_**
@@ -59,7 +59,7 @@ When moving the mouse, the nearby panorama will show up on the floor with an X. 
 
 ## Change of Floor
 
-As you can see, there are three buttons above the small map. On the left, there's a dropdown list showing different floors. You can choose your desired floor and switch to it just by one click. On the right side, there are _floor_ _up_ and _floor_ _down_ buttons, you can choose to go up or down one floor. Remember, when you are on the highest floor, the _floor_ _up_ button will be disable, and when you are on the lowest floor, the _floor_ _down_ button will be disable! See **Fig 5.**
+There are three buttons above the small map. On the left, there's a dropdown list showing different floors. Users can choose desired floor and switch to it by clicking. On the right side, there are _floor_ _up_ and _floor_ _down_ buttons, Users can go up or down the stairs. Remember, when users are on the highest floor, the _floor_ _up_ button will be disabled, and when users are on the lowest floor, the _floor_ _down_ button will be disabled. Both buttons are disabled if there is only one floor from the dataset. See **Fig 5.**
 
 ![image](https://user-images.githubusercontent.com/51960333/124620173-880e9c00-de79-11eb-9122-676d34022b0d.png)   
 **_Fig 5. Change of Floor_**
@@ -69,22 +69,22 @@ As you can see, there are three buttons above the small map. On the left, there'
 ## Floor Map
 
 ### Basic control
-Under the button control, you can see a small map, which contains the plane figure of the current floor. At the top left side, you can use the _+_ and _-_ button to zoom in and out to see the floor structure better. Keep in mind that using your mousewheel to zoom is also possible. **Fig 6.** shows when you zoom in the small map.
+Under the button control, users can see a small map, which contains the plane figure of the current floor. At the top left side, users can use the _+_ and _-_ button to zoom in and out to see the floor structure better. Keep in mind that using mousewheel to zoom is also possible. **Fig 6.** shows when you zoom in the small map.
 
 ![image](https://user-images.githubusercontent.com/51960333/124613394-76c29100-de73-11eb-9023-2eb2b7c84b77.png)  
 **_Fig 6. Floor Map._**
 ****
 
 ### Full Screen Mode
-Next is the _Full Screen_ button in the small map, which allows the user to view the map in the full screen mode, and close the full screen mode either by clicking the _Close Full Screen_ button or pressing the esc button on the keyboard. In addition, when you scroll the mouse and move on the small map, you will see different parts of the plane figure. **Fig 7** shows when you use full screen mode.
+The next is the _Full Screen_ button in the small map, which allows users to view the map in the full screen mode, and close the full screen mode either by clicking the _Close Full Screen_ button or pressing the esc button on the keyboard. In addition, when users scroll the mouse and move on the small map, users will see different parts of the plane figure. **Fig 7** shows the map with full screen mode.  
 
 ![image](https://user-images.githubusercontent.com/51960333/124613627-b7220f00-de73-11eb-8230-409232de6d47.png)  
 **_Fig 7. Full Screen Mode of the Map._**
 ****
 
 ### Viewing Direction, Standing Location and Fast Movement
-The last part of the small map is the red triangle and the dots. The red triangle shows which direction you are looking. You can experience more precise direction on the floor when viewing the panorama.(See **Fig 8**) 
-The red dot is the panorama that you are currently at, while the black dots are the other panoramas on this floor. You could jump to any place you want on the floor by double clicking the black dot. See **Fig 9.** 
+The last part of the small map is the red triangle and the dots. The red triangle shows which direction users are looking. Users can experience more precise direction on the floor when viewing the panorama.(See **Fig 8**) 
+The red dot is the panorama where users are currently at, while the black dots are the other panoramas on this floor. Users could jump to any place on the same floor by double clicking the black dot. See **Fig 9.** 
 
 ![image](https://user-images.githubusercontent.com/51960333/124615069-2fd59b00-de75-11eb-9131-d28a12f0865c.png)  
 **_Fig 8. Viewing Direction of the User._**
