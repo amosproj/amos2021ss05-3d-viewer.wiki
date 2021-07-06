@@ -326,6 +326,57 @@ The array describing contained images describes sequences of images contained in
   </tr>
 </table>
 
+
+**Floor map data**
+
+The floor map data contains the following names:
+
+<table>
+  <tr>
+  <td>"name"
+   <td>String
+   </td>
+   <td>Base name for the floor map image (e.g. "map(i))
+   </td>
+  </tr>
+  <tr>
+  <td>"density"
+   <td>Number
+   </td>
+   <td>Number of floor map image pixels per meter
+   </td>
+  </tr>
+  <tr>
+  <td>"width"
+   <td>Number
+   </td>
+   <td>Width of floor map image (in pixels)
+</td>
+  </tr>
+  <tr>
+  <td>"height"
+   <td>Number
+   </td>
+   <td>Height of floor map image (in pixels)
+</td>
+  </tr>
+  <tr>
+  <td>"x"
+   <td>Number
+   </td>
+   <td>X coordinate corresponding to "lon0" in floor map image (in pixels)
+</td>
+  </tr>
+<tr>
+  <td>"y"
+   <td>Number
+   </td>
+   <td>Y coordinate corresponding to "lat0" in floor map image (in pixels)
+</td>
+  </tr>
+</table>
+
+
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the JavaScript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
