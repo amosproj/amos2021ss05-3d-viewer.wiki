@@ -24,7 +24,7 @@ Chrome and Microsoft Edge are recommended for accessing this web application. Th
 
 
 
-![image](https://user-images.githubusercontent.com/34005236/124004889-bfdc9600-d9d8-11eb-8e3e-31561559618e.png)
+![image](https://user-images.githubusercontent.com/51960333/124566745-a063c400-de43-11eb-97d7-11ef9f7a1969.png)  
 **_Fig 1. Start Page of the 3D Viewer._**
 ****
 
@@ -34,7 +34,7 @@ Chrome and Microsoft Edge are recommended for accessing this web application. Th
 
 With the mouse or touch-pad, one can rotate in any direction in the panorama at a normal speed and view the room. You just hold down the left mouse button and move in any direction you want. You are also able to determine your location on the map so that you don’t get lost. See **Fig 2.**
 
-![image](https://user-images.githubusercontent.com/34005236/124006547-b3593d00-d9da-11eb-948d-2431aef92b2c.png)
+![image](https://user-images.githubusercontent.com/51960333/124611425-ba1c0000-de71-11eb-8943-6ba825f66e90.png)  
 **_Fig 2. Rotation of the Panorama._**
 ****
 
@@ -44,7 +44,7 @@ With the mouse or touch-pad, one can rotate in any direction in the panorama at 
 
 The function of zooming and viewing an image from a distance is also present. You can zoom in/out the image while the person is static. You just have to scroll the mouse wheel. The good part is that the zooming goes in the direction you want, meaning you have control of the area you want to zoom without the camera changing its view. See **Fig 3.**
 
-![image](https://user-images.githubusercontent.com/34005236/124006773-f1566100-d9da-11eb-9a38-563fda834483.png)
+![image](https://user-images.githubusercontent.com/51960333/124611953-36aede80-de72-11eb-9e1c-3a75c3c5644a.png)  
 **_Fig 3. Zoom in / out of the Panorama._**
 ****
 
@@ -53,7 +53,7 @@ The function of zooming and viewing an image from a distance is also present. Yo
 
 When moving the mouse, the nearby panorama will show up on the floor with an X. You can double click your mouse whenever X shows up to move to your desired place. Be careful that if the cursor is too far from the ground to the ceiling, the mesh will disapper. In addition, the panoramas behind the walls won't show up, so you should always walk through normal passages. See **Fig 4.**
 
-![image](https://user-images.githubusercontent.com/34005236/124006998-337fa280-d9db-11eb-9273-d7fd58c0e78e.png)
+![image](https://user-images.githubusercontent.com/51960333/124612483-a6bd6480-de72-11eb-83ac-19ad91f9142c.png)  
 **_Fig 4. Nearest Location of Panorama / Movement between Panorama_**
 ****
 
@@ -61,7 +61,7 @@ When moving the mouse, the nearby panorama will show up on the floor with an X. 
 
 As you can see, there are three buttons above the small map. On the left, there's a dropdown list showing different floors. You can choose your desired floor and switch to it just by one click. On the right side, there are _floor_ _up_ and _floor_ _down_ buttons, you can choose to go up or down one floor. Remember, when you are on the highest floor, the _floor_ _up_ button will be disable, and when you are on the lowest floor, the _floor_ _down_ button will be disable! See **Fig 5.**
 
-![image](https://user-images.githubusercontent.com/34005236/124008252-8574f800-d9dc-11eb-97bb-f8a25c528567.png)  
+![image](https://user-images.githubusercontent.com/51960333/124612995-14699080-de73-11eb-87e2-69106d789870.png)  
 **_Fig 5. Change of Floor_**
 ****
 
@@ -71,31 +71,27 @@ As you can see, there are three buttons above the small map. On the left, there'
 ### Basic control
 Under the button control, you can see a small map, which contains the plane figure of the current floor. At the top left side, you can use the _+_ and _-_ button to zoom in and out to see the floor structure better. Keep in mind that using your mousewheel to zoom is also possible. **Fig 6.** shows when you zoom in the small map.
 
-![image](https://user-images.githubusercontent.com/34005236/124008978-557a2480-d9dd-11eb-90f6-2edc6951afe9.png)  
+![image](https://user-images.githubusercontent.com/51960333/124613394-76c29100-de73-11eb-9023-2eb2b7c84b77.png)  
 **_Fig 6. Floor Map._**
 ****
 
 ### Full Screen Mode
 Next is the _Full Screen_ button in the small map, which allows the user to view the map in the full screen mode, and close the full screen mode either by clicking the _Close Full Screen_ button or pressing the esc button on the keyboard. In addition, when you scroll the mouse and move on the small map, you will see different parts of the plane figure. **Fig 7** shows when you use full screen mode.
 
-![image](https://user-images.githubusercontent.com/34005236/124009810-5495c280-d9de-11eb-9ffc-561102c713e0.png)
+![image](https://user-images.githubusercontent.com/51960333/124613627-b7220f00-de73-11eb-8230-409232de6d47.png)  
 **_Fig 7. Full Screen Mode of the Map._**
 ****
 
 ### Viewing Direction, Standing Location and Fast Movement
 The last part of the small map is the red triangle and the dots. The red triangle shows which direction you are looking. You can experience more precise direction on the floor when viewing the panorama.(See **Fig 8**) 
-The red dot is the panorama that you are currently at, while the black dots are the other panoramas on this floor. You could jump to any place you want on the floor by double clicking the closest black dot. See **Fig 9.** 
+The red dot is the panorama that you are currently at, while the black dots are the other panoramas on this floor. You could jump to any place you want on the floor by double clicking the black dot. See **Fig 9.** 
 
-![image](https://user-images.githubusercontent.com/34005236/124010830-a2f79100-d9df-11eb-8d1f-9016d2e8ba74.png)
+![image](https://user-images.githubusercontent.com/51960333/124615069-2fd59b00-de75-11eb-9131-d28a12f0865c.png)  
 **_Fig 8. Viewing Direction of the User._**
 
-![image](https://user-images.githubusercontent.com/34005236/124011100-ed790d80-d9df-11eb-9190-ae2e7af341d8.png)
+![image](https://user-images.githubusercontent.com/51960333/124617973-ab384c00-de77-11eb-8969-861b692d23e8.png)  
 **_Fig 9. User Standing Location and Fast Movement by Map._**
 ****
-
-<add right click list>
-
-<add raycaster>
 
 ## A Plugin Example - ivPointsLayer™
 
