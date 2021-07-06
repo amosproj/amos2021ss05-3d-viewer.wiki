@@ -273,6 +273,59 @@ The orientation of the panorama image relative to east is specified using a quat
 
 
 ![](https://i.postimg.cc/R0VcXjTf/image.jpg)
+
+
+**Floors Object**
+
+The names in the floors object are floor names.The floors object contains one named object as value per floor name.The named object per floor contains the following names:
+
+
+<table>
+  <tr>
+  <td>"i"
+   <td>Array
+   </td>
+   <td>Array describing contained images
+   </td>
+  </tr>
+  <tr>
+  <td>"map"
+   <td>Object
+   </td>
+   <td>Floor map data
+   </td>
+  </tr>
+  <tr>
+  <td>"z"
+   <td>Number
+   </td>
+   <td>Z coordinate of floor (in meters)
+</td>
+  </tr>
+</table>
+
+
+**Array describing contained Images**
+
+The array describing contained images describes sequences of images contained in thisfloor.Each entry is a pair (realized as array) with the following entries:
+
+<table>
+  <tr>
+  <td>0
+   <td>Number
+   </td>
+   <td>Smallest (imageNum) in sequence
+   </td>
+  </tr>
+  <tr>
+  <td>1
+   <td>Number
+   </td>
+   <td>Biggest (imageNum) in sequence
+</td>
+  </tr>
+</table>
+
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the JavaScript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
