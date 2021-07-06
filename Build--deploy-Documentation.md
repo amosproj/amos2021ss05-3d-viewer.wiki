@@ -7,12 +7,12 @@
 * Build process
 * Deployment
 * Launching
-* Testing
+* Testing of functions
   
 
 ## Introduction
 
-The purpose of this Software is to create an easy, user-friendly 3D Panorama viewer which has different functions like zooming in, rotating, switching between panoramas and the use of a mouse or arrow keys to navigate through panoramas. A map is also included to enable the user to know their location whilst moving through the rooms/floors. 
+The purpose of this software is to create an easy, user-friendly 3D Panorama viewer which allows different functions like zooming in/out, rotating, switching between panoramas and the use of a mouse or arrow keys to navigate through panoramas. A map is also included such that the user knows their location whilst moving through the rooms/floors. 
 
 This document provides information on how to build/deploy a 3D Panorama viewer.
 
@@ -58,15 +58,15 @@ Includes the js files and main.js
   * As the software is written in web technologies (html, css and mostly javascript), the files will be delivered to the end user. 
   * There the browser will compile the javascript, link all the files together and render the final result in the browser window on the user's monitor.
 
-> A new Panorama viewer model can be built by following the Software Architecture overview below:
-* [New 3D Panorama viewer model](https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation)
+When building a new model for a pano-based-3D-viewer 
+
   
 # Deployment
 The codebase includes everything from the HTML index file to minified versions of the javascript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
 # Launching
  - Any Code Editor can be used .For this project [Visual Studio Code editor](https://code.visualstudio.com/) was used and a Live Server plug-in installed .The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
-- The launch can be done using any common Web browser.
+- Launching can be done using any common web browser.
 
-# Testing
+# Testing of functions
 - Once the Solution is running in the Browser all the functions mentioned can be tested.  
