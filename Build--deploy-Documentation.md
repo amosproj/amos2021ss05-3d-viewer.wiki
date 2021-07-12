@@ -56,13 +56,13 @@ Includes the js files and main.js
 # Build Process
 ## Setup and start the Frontend
   * As the software is written in web technologies (html, CSS and mostly JavaScript), the files will be delivered to the end user. 
-  * There the browser will compile the JavaScript, link all the files together and render the final result in the browser window on the user's monitor.
+  * There, the browser will compile the JavaScript, link all the files together and render the final result in the browser window on the user's monitor.
 
 A new model for a pano-based-3D-viewer can be built with the help of the metadata below.
 
 ****Folder Structure****
 
-The data ("model") to be displayed by a pano-based 3D-Viewer is contained in a folder and its sub folders and transmitted by a web server to the web browser.
+The data ("model") to be displayed by a pano-based 3D-Viewer, which is contained in a folder and its sub folders and transmitted by a web server to the web browser.
 
 **Root Folder**
 
@@ -113,7 +113,7 @@ The root folder of the model (accessible through the baseUrl) contains the follo
 
 **Image Group Folder**
 
-The necessary images to display panorama images for different locations were grouped indifferent folders to avoid oversized directories on the web server.The   necessary   images   for   a   panorama   image   location  (imageNum)  (as   defined   by data.json) are stored in a folder (groupName). The (groupName) is created as follows:The integer (imageNum) is divided by 100 and rounded down to the next integer less than or equal to the result of the division.The   image   group   folder   (e.g.  0)   contains   the   following   files   for   each   panorama   image location (imageNum):
+The Panorama Images were grouped in different folders to avoid oversized directories on the web Server. The required images for a panorama image location (imageNum) (as   defined   by data.json) are stored in a folder (groupName). The (groupName) is created as follows: The integer (imageNum) is divided by 100 and rounded down to the next integer less than or equal to the result of the division. The image group folder (e.g.  0) contains the following files for each panorama image location (imageNum):
 
 <table>
   <tr>
@@ -201,7 +201,7 @@ The metadata is contained in the root object with the following names:
 
 **Images Array**
 
-The images array contains one entry per panorama image. The first entry corresponds to(imageNum)0.Each entry is an array with the following entries:
+The images array contains one entry per panorama image. The first entry corresponds to (imageNum) 0. Each entry is an array with the following entries:
 
 
 <table>
@@ -277,7 +277,7 @@ The orientation of the panorama image relative to east is specified using a quat
 
 **Floors Object**
 
-The names in the floors object are floor names.The floors object contains one named object as value per floor name.The named object per floor contains the following names:
+The names in the floors object are floor names. The floors object contains one named object as value per floor name. The named object per floor contains the following names:
 
 
 <table>
@@ -307,7 +307,7 @@ The names in the floors object are floor names.The floors object contains one na
 
 **Array describing contained Images**
 
-The array describing contained images describes sequences of images contained in thisfloor.Each entry is a pair (realized as array) with the following entries:
+The array describing contained images describes sequences of images consisting in this floor. Each entry is a pair (realized as array) with the following entries:
 
 <table>
   <tr>
@@ -378,10 +378,10 @@ The floor map data contains the following names:
 
 
 # Deployment
-The codebase includes everything from the HTML index file to minified versions of the JavaScript libraries in use. Thus the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
+The codebase includes everything from the HTML index file to minimize the JavaScript libraries in use. Thus, the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
 # Launching
- - Any Code Editor can be used .For this project [Visual Studio Code editor](https://code.visualstudio.com/) was used and a Live Server plug-in installed .The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+ - Any Code Editor can be used for this project, such as [Visual Studio Code editor](https://code.visualstudio.com/) and a Live Server plug-in was installed. The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 - Launching can be done using any common web browser.
 
 # Testing of functions
