@@ -381,7 +381,7 @@ The floor map data contains the following names:
 The codebase includes everything from the HTML index file to minimize the JavaScript libraries in use. Thus, the deployment is simply done by copying it on a webserver and have the content delivered via HTTP to the user.
 
 # Launching
- - Any Code Editor can be used for this project, such as [Visual Studio Code editor](https://code.visualstudio.com/) and a Live Server plug-in was installed. The Live server enables the viewing of the object. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
+ - Any Code Editor can be used for this project, such as [Visual Studio Code editor](https://code.visualstudio.com/) and a Live Server plug-in was installed. The Live server enables the viewing of the object from any common browser. The launch settings can be found in the [index.html](https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/src/index.html).
 - Launching can be done using any common web browser.
 
 # Testing of functions
