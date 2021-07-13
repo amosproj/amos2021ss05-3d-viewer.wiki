@@ -13,6 +13,7 @@ The 3D Panorama Viewer Web Application applies technology-based solution with pr
 - [Nearest Location of Panorama / Movement between Panorama](#nearest-location-of-panorama--movement-between-panorama)
 - [Change of floor](#change-of-floor)
 - [Floor Map](#floor-map)
+- [Navigation via Keyboard](#navigation-via-keyboard)
 - [A Plugin Example - ivPointsLayer™](#a-plugin-example---ivpointslayer)
 
 
@@ -92,6 +93,10 @@ The red dot is the panorama, where user is currently at, while the black dots ar
 ![image](https://user-images.githubusercontent.com/51960333/124617973-ab384c00-de77-11eb-8969-861b692d23e8.png)  
 **_Fig. 9: User Standing Location and Fast Movement by Map_**
 ****
+
+## Navigation via keyboard
+The 3D panorama viewer can also be navigated by users' keyboard. By pressing **↑** or **↓**, users can step forward or backward to another panorama. By pressing **←** or **→**, users can turn the viewing direction to left or right. By pressing **U** or **D**, users can go up or down the stairs. By pressing **+** or **-**, users can zoom in or out the panorama.  
+
 
 ## A Plugin Example - ivPointsLayer™
 
